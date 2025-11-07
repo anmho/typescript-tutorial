@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+
+# Environment files
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Misc
+coverage/
+*.log
